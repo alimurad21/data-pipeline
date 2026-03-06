@@ -1,0 +1,6 @@
+age,salary,city,purchased
+25,50000,Lahore,0
+30,,Karachi,1
+35,65000,Lahore,0
+,,Islamabad,1
+40,70000,Karachi,1
